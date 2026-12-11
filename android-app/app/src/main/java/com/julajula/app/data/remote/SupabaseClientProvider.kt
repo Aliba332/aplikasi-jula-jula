@@ -6,8 +6,8 @@ import io.github.jan.supabase.createSupabaseClient
 import io.github.jan.supabase.postgrest.Postgrest
 
 object SupabaseClientProvider {
-    private const val SUPABASE_URL = "GANTI_DENGAN_PROJECT_URL_SUPABASE"
-    private const val SUPABASE_ANON_KEY = "GANTI_DENGAN_ANON_KEY_SUPABASE"
+    private const val SUPABASE_URL = https://zcyxdadghkmprawmtphb.supabase.co
+    private const val SUPABASE_ANON_KEY = sb_publishable_EsQOcLz8bBmBzYeRTtRaOw_xyJdCCBh
 
     val isConfigured: Boolean
         get() = !SUPABASE_URL.startsWith("GANTI_") && !SUPABASE_ANON_KEY.startsWith("GANTI_")
